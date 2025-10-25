@@ -1,4 +1,4 @@
-#OLED Display Test for Raspberry Pi Pico
+## OLED Display Test for Raspberry Pi Pico
 
 ## 📋 Table of Contents
 - [Overview](#overview)
