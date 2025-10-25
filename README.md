@@ -7,7 +7,7 @@
 
 ## 🚀 Overview
 
-**PWREUV** is a sophisticated water safety monitoring system that integrates **multi-sensor analysis** (TDS, turbidity, temperature) with **UV inactivation capabilities**. Designed for portable bottle integration, it provides instant water safety assessments through advanced sensor fusion and real-time analytics.
+**PWREUV** is a sophisticated water safety monitoring system that integrates **multi-sensor analysis** (TDS, turbidity, temperature) with **UV inactivation capabilities**. Designed for seamless integration with portable bottles, it provides instant water safety assessments through advanced sensor fusion and real-time analytics.
 
 ### 🎯 **Key Capabilities**
 - **Multi-parameter Analysis**: TDS, turbidity, and temperature monitoring
