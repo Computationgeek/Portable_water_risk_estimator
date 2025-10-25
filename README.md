@@ -94,7 +94,5 @@ This project is developed by **Team Disruptors**. External contributions are not
 
 *Advancing water safety through innovative sensor technology*
 
-**⬆ Back to Top** • **📧 Contact Us** • **🔗 Visit Repository**
 
-</div>
 
