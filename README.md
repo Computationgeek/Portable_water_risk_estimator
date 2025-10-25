@@ -7,11 +7,11 @@
 
 ## 🚀 Overview
 
-PWREUV is a sophisticated water safety monitoring system that integrates **multi-sensor analysis** (TDS, turbidity, temperature) with **UV inactivation capabilities**. Designed for portable bottle integration, it provides instant water safety assessments through advanced sensor fusion and real-time analytics.
+**PWREUV** is a sophisticated water safety monitoring system that integrates **multi-sensor analysis** (TDS, turbidity, temperature) with **UV inactivation capabilities**. Designed for portable bottle integration, it provides instant water safety assessments through advanced sensor fusion and real-time analytics.
 
 ### 🎯 **Key Capabilities**
 - **Multi-parameter Analysis**: TDS, turbidity, and temperature monitoring
-- **UV-C Inactivation**: Integrated purification system
+- **UV-C Inactivation**: Integrated purification system  
 - **Battery-Powered Operation**: Portable field deployment
 - **Real-time Safety Assessment**: Instant contamination detection
 - **Compact Form Factor**: Designed for bottle integration
@@ -20,17 +20,17 @@ PWREUV is a sophisticated water safety monitoring system that integrates **multi
 
 ## 📁 Project Structure
 
+```
 PWREUV/
-├── 📚 docs/ # Documentation & technical specifications
-├── 🔧 firmware/ # Production firmware and embedded code
-├── 🧪 dev-board/ # Development board design and testing
-│ ├── 📋 pinout.md # Hardware interface documentation
-│ ├── 🔌 schematic/ # Circuit design and PCB layouts
-│ └── 💻 test-code/ # Hardware validation test scripts
-├── ⚖️ calibration/ # Sensor calibration procedures & data
-└── 🔬 research/ # Technical research and validation studies
-text
-
+├── 📚 docs/                    # Documentation & technical specifications
+├── 🔧 firmware/                # Production firmware and embedded code
+├── 🧪 dev-board/              # Development board design and testing
+│   ├── 📋 pinout.md           # Hardware interface documentation
+│   ├── 🔌 schematic/          # Circuit design and PCB layouts
+│   └── 💻 test-code/          # Hardware validation test scripts
+├── ⚖️ calibration/            # Sensor calibration procedures & data
+└── 🔬 research/               # Technical research and validation studies
+```
 
 ---
 
@@ -58,12 +58,12 @@ text
 
 ## 🛠️ Getting Started
 
-### 📋 Prerequisites
-- Embedded development environment (Arduino/PlatformIO)
-- Hardware prototyping tools
-- Sensor calibration equipment
+### 📋 **Prerequisites**
+- **Embedded development environment** (Arduino/PlatformIO)
+- **Hardware prototyping tools**
+- **Sensor calibration equipment**
 
-### 🔧 Installation
+### 🔧 **Installation**
 ```bash
 # Clone repository
 git clone https://github.com/TeamDisruptors/PWREUV.git
@@ -71,19 +71,58 @@ cd PWREUV
 
 # Review documentation
 cd docs/
+```
 
-🧪 Testing
-bash
-
+### 🧪 **Testing**
+```bash
 # Run hardware validation tests
 cd dev-board/test-code/
 # Execute specific component test scripts
+```
 
-📄 License
+---
 
-PROPRIETARY SOFTWARE
+## 📊 **Documentation**
+
+- **📖 [Technical Specifications](./docs/technical-specs.md)** - Hardware and software requirements
+- **🛠️ [Development Guide](./docs/development-guide.md)** - Building and contributing  
+- **⚖️ [Calibration Manual](./calibration/calibration-guide.md)** - Sensor setup and tuning
+- **🔌 [Hardware Design](./dev-board/schematic/)** - Circuit schematics and PCB layouts
+
+---
+
+## 👥 **Team Collaboration**
+
+This project follows **structured development workflows**:
+- **Modular Design**: Independent component development
+- **Version Control**: Feature branching and code review
+- **Documentation**: Comprehensive technical documentation
+- **Testing**: Hardware and software validation protocols
+
+---
+
+## 📄 **License**
+
+**PROPRIETARY SOFTWARE**  
 Copyright (c) 2024 Team Disruptors. All Rights Reserved.
 
-This software and associated documentation are proprietary property of Team Disruptors. No part of this project may be copied, reproduced, distributed, or modified without express written permission.
+This software and associated documentation are **proprietary property of Team Disruptors**. No part of this project may be copied, reproduced, distributed, or modified without express written permission.
 
+---
+
+## 🤝 **Contributing**
+
+This project is developed by **Team Disruptors**. External contributions are not currently accepted. For collaboration inquiries, please contact the development team.
+
+---
+
+<div align="center">
+
+### 🔒 **Proprietary Technology by Team Disruptors**
+
+*Advancing water safety through innovative sensor technology*
+
+**⬆ Back to Top** 
+
+</div>
 
