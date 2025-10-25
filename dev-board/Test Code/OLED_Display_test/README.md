@@ -1,16 +1,5 @@
 # OLED Display Test for Raspberry Pi Pico
 
-## 📋 Table of Contents
-- [Overview](#overview)
-- [Hardware Requirements](#hardware-requirements)
-- [Pin Configuration](#pin-configuration)
-- [Software Setup](#software-setup)
-- [Building the Project](#building-the-project)
-- [Flashing to Pico](#flashing-to-pico)
-- [Code Customization](#code-customization)
-- [Troubleshooting](#troubleshooting)
-- [Library Reference](#library-reference)
-
 ## 🚀 Overview
 
 This test code verifies SSD1306 OLED display functionality on Raspberry Pi Pico. It displays "TEAM DISRUPTORS" using different font sizes and demonstrates basic OLED operations.
