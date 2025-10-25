@@ -79,18 +79,6 @@ bash
 cd dev-board/test-code/
 # Execute specific component test scripts
 
-👥 Team Collaboration
-
-This project follows structured development workflows:
-
-    Modular Design: Independent component development
-
-    Version Control: Feature branching and code review
-
-    Documentation: Comprehensive technical documentation
-
-    Testing: Hardware and software validation protocols
-
 📄 License
 
 PROPRIETARY SOFTWARE
