@@ -18,22 +18,6 @@
 
 ---
 
-## 📁 Project Structure
-
-```
-PWREUV/
-├── 📚 docs/                    # Documentation & technical specifications
-├── 🔧 firmware/                # Production firmware and embedded code
-├── 🧪 dev-board/              # Development board design and testing
-│   ├── 📋 pinout.md           # Hardware interface documentation
-│   ├── 🔌 schematic/          # Circuit design and PCB layouts
-│   └── 💻 test-code/          # Hardware validation test scripts
-├── ⚖️ calibration/            # Sensor calibration procedures & data
-└── 🔬 research/               # Technical research and validation studies
-```
-
----
-
 ## 🔬 Technical Features
 
 ### 🎛️ **Sensor Integration**
@@ -122,7 +106,7 @@ This project is developed by **Team Disruptors**. External contributions are not
 
 *Advancing water safety through innovative sensor technology*
 
-**⬆ Back to Top** 
 
-</div>
+
+
 
