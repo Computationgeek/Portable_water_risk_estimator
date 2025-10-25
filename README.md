@@ -7,7 +7,7 @@
 
 ## 🚀 Overview
 
-**PWREUV** is a sophisticated water safety monitoring system that integrates **multi-sensor analysis** (TDS, turbidity, temperature) with **UV inactivation capabilities**. Designed for seamless integration with portable bottles, it provides instant water safety assessments through advanced sensor fusion and real-time analytics.
+**PWREUV** is a sophisticated water safety monitoring system that integrates **multi-sensor analysis** (TDS, turbidity, temperature) with **UV inactivation capabilities**. Designed for portable bottle integration, it provides instant water safety assessments through advanced sensor fusion and real-time analytics.
 
 ### 🎯 **Key Capabilities**
 - **Multi-parameter Analysis**: TDS, turbidity, and temperature monitoring
@@ -30,7 +30,6 @@
 - **Battery-Powered Design**: Portable field operation
 - **Compact Form Factor**: Bottle-integrated deployment
 - **Real-time Processing**: Instant safety assessment
-- **Wireless Connectivity**: Data logging and remote monitoring
 
 ### 🔧 **Development Framework**
 - **Modular Firmware**: Scalable code architecture
@@ -43,7 +42,7 @@
 ## 🛠️ Getting Started
 
 ### 📋 **Prerequisites**
-- **Embedded development environment** (Arduino/PlatformIO)
+- **Embedded development environment** (Arduino/VScode)
 - **Hardware prototyping tools**
 - **Sensor calibration equipment**
 
@@ -62,7 +61,7 @@ cd docs/
 # Run hardware validation tests
 cd dev-board/test-code/
 # Execute specific component test scripts
----
+```
 
 ## 👥 **Team Collaboration**
 
@@ -95,7 +94,7 @@ This project is developed by **Team Disruptors**. External contributions are not
 
 *Advancing water safety through innovative sensor technology*
 
+**⬆ Back to Top** • **📧 Contact Us** • **🔗 Visit Repository**
 
-
-
+</div>
 
