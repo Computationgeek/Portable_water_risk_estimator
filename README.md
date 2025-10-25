@@ -62,17 +62,6 @@ cd docs/
 # Run hardware validation tests
 cd dev-board/test-code/
 # Execute specific component test scripts
-```
-
----
-
-## 📊 **Documentation**
-
-- **📖 [Technical Specifications](./docs/technical-specs.md)** - Hardware and software requirements
-- **🛠️ [Development Guide](./docs/development-guide.md)** - Building and contributing  
-- **⚖️ [Calibration Manual](./calibration/calibration-guide.md)** - Sensor setup and tuning
-- **🔌 [Hardware Design](./dev-board/schematic/)** - Circuit schematics and PCB layouts
-
 ---
 
 ## 👥 **Team Collaboration**
