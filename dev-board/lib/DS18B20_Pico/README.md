@@ -55,8 +55,7 @@ cp -r DS18B20_Pico/ your-project/lib/
 
 ### Method 2: Git Submodule
 ```bash
-git submodule add https://github.com/your-repo/DS18B20_Pico.git lib/DS18B20_Pico
-```
+git submodule add https://github.com/TeamDisruptors/PWREUV.git lib/DS18B20_Pico
 
 ## Integration in Your Project
 
