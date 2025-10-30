@@ -172,7 +172,6 @@ int main() {
 
 ## Performance Specifications
 
-- **Conversion Time**: 93.75ms (9-bit resolution)
 - **Accuracy**: ±0.5°C (-10°C to +85°C)
 - **Temperature Range**: -55°C to +125°C
 - **Supply Voltage**: 3.0V to 5.5V
