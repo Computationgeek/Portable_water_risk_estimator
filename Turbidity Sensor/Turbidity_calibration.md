@@ -118,20 +118,6 @@ Instead, **relative deviation from baseline** is used:
 
 ---
 
-## 8. NTU Formula Evaluation (Reference Only)
-
-The empirical polynomial provided by the manufacturer:
-
-[
-\text{NTU} = -1120.4V^2 + 5742.3V - 4352.9
-]
-
-When applied to the baseline voltage:
-
-[
-V = 2.162\Rightarrow \text{NTU} \approx 2800
-]
-
 ### Important Note
 
 This value is **not physically meaningful** for distilled water and demonstrates why **absolute NTU computation is avoided** in this design.
