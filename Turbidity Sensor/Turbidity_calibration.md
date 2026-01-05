@@ -93,10 +93,6 @@ All voltage calculations indicate **real measured VREF**, not nominal values.
 
 ### 6.2 Final Baseline Selection
 
-[
-\boxed{V_{\text{baseline}} = 2.162\text{ V}}
-]
-
 This value is used as the **optical zero reference** for turbidity.
 
 ---
