@@ -1,6 +1,6 @@
 /**
  * PWRE - Portable Water Risk Estimator
- * Firmware v2.0.4 - Bug Fix Release
+ * Firmware v2.0.4 
  * 
 */
 
