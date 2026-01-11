@@ -1,6 +1,6 @@
 /**
  * PWRE - Portable Water Risk Estimator
- * Firmware v2.0.5 - Production Release
+ * Firmware v2.0.5 - Bug fix & logo  Release
  * 
  * FIXED:
  * - Non-blocking logo display (state machine based)
