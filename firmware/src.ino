@@ -660,7 +660,7 @@ void display_water_state(WaterState state) {
   display.setCursor(cursor_x, 0);
   display.println(state_info[state].label);
   
-  cursor_x = safe_center_text(state_info[state].action, 1);Y
+  cursor_x = safe_center_text(state_info[state].action, 1);
   display.setTextSize(1);
   display.setCursor(cursor_x, 18);
   display.println(state_info[state].action);
