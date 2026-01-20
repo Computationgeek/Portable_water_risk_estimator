@@ -72,7 +72,6 @@ Firmware validates sensor connectivity and valid operating ranges before analysi
 - Predictable performance (no heap fragmentation)
 - Embedded production awareness (prototype-ready engineering practices)
 
----
 
 ## State Machine Workflow
 The firmware operates through a deterministic FSM pipeline:
