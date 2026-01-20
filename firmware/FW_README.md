@@ -97,7 +97,6 @@ The firmware operates through a deterministic FSM pipeline:
 - `ERROR` state (sensor validation failure)
 - `TIMEOUT` state (analysis exceeded allowed time)
 
----
 
 ## Parameters & Thresholds
 ### Measured Parameters
