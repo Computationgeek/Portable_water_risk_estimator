@@ -7,13 +7,14 @@
  * - Non-blocking OneWire (1000ms timeout)
  * - Peripheral soft-reset on errors
  * - CPU sleep optimization in IDLE
+ * - Added a haptic feedback on boot which is hardcoded
  */
 #include <Wire.h>
 #include <Adafruit_GFX.h>
 #include <Adafruit_SSD1306.h>
 #include <OneWire.h>
 #include <DallasTemperature.h>
-#include <hardware/watchdog.h>  
+#include <hardware/watchdog.h>  // RP2040 WATCHDOG
 
 /**
  * LOGO BITMAP - 128x64 monochrome (1024 bytes)
@@ -146,7 +147,7 @@ DallasTemperature tempSensor(&oneWire);
 #define TEMP_UPDATE_INTERVAL_MS 2000
 #define SAMPLE_TIMEOUT_MS      20000
 #define IDLE_TIMEOUT_MS        50000
-#define WATCHDOG_TIMEOUT_MS    5000  // Watchdog timer set to 5 seconds to recover after a code freeze
+#define WATCHDOG_TIMEOUT_MS    5000  // NEW: 5s WDT
 
 // WATER QUALITY STATES
 enum WaterState {
@@ -276,6 +277,16 @@ void setup() {
   
   display.drawBitmap(0, 0, logo_bitmap, 128, 64, SSD1306_WHITE);
   display.display();
+  
+  // Boot haptic feedback (smartphone-style)
+  digitalWrite(MOTOR_PIN, HIGH);
+  delay(200);
+  digitalWrite(MOTOR_PIN, LOW);
+  delay(100);
+  digitalWrite(MOTOR_PIN, HIGH);
+  delay(200);
+  digitalWrite(MOTOR_PIN, LOW);
+  watchdog_update();
   
   // Initialize temp sensor with NON-BLOCKING mode
   tempSensor.begin();
