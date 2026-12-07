@@ -3,8 +3,7 @@
 > **Portable Water Risk Estimator with UV Inactivation**  
 > *Real-time multi-sensor water quality analysis in a compact, battery-powered device*
 
-**![Uploading 41C64649-ABDA-4583-8A00-FF529CDE92AE.jpg…]()**
-
+<img width="2160" height="3840" alt="41C64649-ABDA-4583-8A00-FF529CDE92AE" src="https://github.com/user-attachments/assets/d9957fd5-285c-4735-835f-ec6d4f98b8bf" />
 
 ---
 
